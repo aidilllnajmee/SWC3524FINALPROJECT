@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=SimpleSplayTree
+comment1.params=
+comment1.target=SimpleSplayTree()
+comment2.params=y
+comment2.target=SimpleSplayTree.Node\ rightRotate(SimpleSplayTree.Node)
+comment3.params=x
+comment3.target=SimpleSplayTree.Node\ leftRotate(SimpleSplayTree.Node)
+comment4.params=root\ key
+comment4.target=SimpleSplayTree.Node\ splay(SimpleSplayTree.Node,\ int)
+comment4.text=\r\n\ The\ main\ splay\ operation.\r\n\ Brings\ the\ node\ with\ the\ given\ key\ to\ the\ root\ of\ the\ tree.\r\n\ If\ the\ key\ is\ not\ in\ the\ tree,\ the\ last\ accessed\ node\ is\ brought\ to\ the\ root.\r\n
+comment5.params=key
+comment5.target=void\ insert(int)
+comment5.text=\r\n\ Inserts\ a\ key\ into\ the\ splay\ tree.\r\n\ The\ newly\ inserted\ node\ becomes\ the\ new\ root.\r\n
+comment6.params=key
+comment6.target=boolean\ search(int)
+comment6.text=\r\n\ Searches\ for\ a\ key\ in\ the\ splay\ tree.\r\n\ If\ found,\ the\ node\ with\ the\ key\ becomes\ the\ new\ root.\r\n\ @return\ true\ if\ the\ key\ is\ found,\ false\ otherwise.\r\n
+comment7.params=key
+comment7.target=void\ delete(int)
+comment7.text=\r\n\ Deletes\ a\ key\ from\ the\ splay\ tree.\r\n
+comment8.params=
+comment8.target=void\ printRoot()
+comment8.text=\r\n\ Prints\ the\ key\ of\ the\ root\ node.\r\n
+comment9.params=args
+comment9.target=void\ main(java.lang.String[])
+numComments=10
